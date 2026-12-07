@@ -20,7 +20,9 @@ jobs:
       - name: Install npm dependencies
         run: npm install
       - name: Font splitting
-        run: node scripts/split-font.ts
+        run: |
+          node scripts/split-font.ts
+          rm public/font/*.ttf
       - name: Build
         run: npm run build
       - name: Deploy
