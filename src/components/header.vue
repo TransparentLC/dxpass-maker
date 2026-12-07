@@ -49,7 +49,7 @@ const showDescription = () => dialog.create({
         <n-image src={new URL('../assets/fonts-comparison.webp', import.meta.url).href} img-props={{ style: { maxWidth: '100%' } }}></n-image>
         <n-p><n-text tag="small" depth={3}>左图：中日字体混用，“玩家名称”为 SEGA_MaruGothic-DB，“测试”因为缺字而使用霞鹜 975 圆体。右图：仅使用霞鹜 975 圆体。</n-text></n-p>
         <n-p><n-text strong>立绘仅作为背景蒙版：</n-text>如果背景图已经包含立绘，则可以启用这一项。启用后立绘图上的图案会被忽略，只读取不透明度作为蒙版应用到背景上。</n-p>
-        <n-p><n-text strong>简化音击角色名称：</n-text>生成图片时自动将音击卡片形如“【稀有等级】角色名[称号]”的名称简化为 DXPASS 风格的“角色名（称号）”，例如：“【SR】星咲 あかり[ようこそ！奏坂へ！]”→”星咲 あかり（ようこそ！奏坂へ！）“。</n-p>
+        <n-p><n-text strong>简化音击角色名称：</n-text>生成图片时自动将音击卡片形如“【稀有等级】角色名[称号]”的名称简化为 DXPASS 风格的“角色名（称号）”，例如：“【SR】星咲 あかり[ようこそ！奏坂へ！]”→“星咲 あかり（ようこそ！奏坂へ！）”。</n-p>
         <n-h3>关于图片加载</n-h3>
         <n-p>因为存储空间吃紧，所以背景和立绘资源使用 JPEG XL 进行了无损压缩，比无损 WebP 还可以再小一些。</n-p>
         <n-p>最新的浏览器（Firefox 158+，Chrome 155+，Safari 17+）已经<n-a href="https://caniuse.com/jpegxl" target="_blank">原生支持 JPEG XL</n-a> 了。对于不支持的浏览器我添加了 polyfill，但是解码图片可能会有点卡。</n-p>
