@@ -37,7 +37,7 @@ const showDescription = () => dialog.create({
         <n-p>DXPASS（でらっくすパス）是舞萌日服限定的，可以在印卡机（カードメイカー）上制作的具有特殊功能的实体卡片。通常印有玩家信息、角色立绘、区域背景等元素，有提升跑图距离、解锁上位难度的谱面等等功能。</n-p>
         <n-image src={new URL('../assets/dxpass.avif', import.meta.url).href} img-props={{ style: { maxWidth: '100%' } }}></n-image>
         <n-p>实体 DXPASS 的制作已于 2026 年 9 月停止，由 maimai MAGiCAL 实装的虚拟卡片“魔法通行证（まじかるパス）”替代。</n-p>
-        <n-p>使用本工具可以快速生成 DXPASS 的卡片图片，你还可以自由对卡片上的内容进行 DIY，例如<n-text strong>将音击、甚至是其他游戏提取的、或是自己绘制的背景和角色立绘</n-text>添加到卡片上。生成的图片可以用于在线分享和自行制作实体周边（打印卡片、制作亚克力）。</n-p>
+        <n-p>使用本工具可以快速生成 DXPASS 的卡片图片，你还可以自由对卡片上的内容进行 DIY，例如<n-text strong>将音击、甚至是其他游戏提取的、或是自己绘制的背景和角色立绘</n-text>添加到卡片上。生成的图片可以用于在线分享和自行制作实体周边（打印卡片、制作亚克力、PCB 和 NFC 卡说不定也可以？！）</n-p>
         <n-h3>设定项说明</n-h3>
         <n-p><n-text strong>背景和立绘：</n-text>建议使用 768x1052 或相同比例但更清晰的图片（DXPASS 实体卡片的大小是 63x88 mm 和 3mm 半径圆角），如果不需要白墨图/镭射层可以忽略立绘的设定。</n-p>
         <n-p><n-text strong>反面图/白墨图：</n-text>可以用于制作亚克力挂件等，将没有立绘和其他元素覆盖的背景部分做成透明的。点击<n-a href={new URL('../assets/dxpass-border.png', import.meta.url).href} download>这里</n-a>可以下载刀线。</n-p>
