@@ -653,7 +653,7 @@ const showPreset = () => {
                                                 placeholder="选择区域"
                                                 options={[
                                                     { label: '（全部区域）', value: null },
-                                                    ...Object.entries(metadata.value.groups).map(([k, v]) => ({ label: v, value: k }))
+                                                    ...Object.entries(metadata.value.groups).map(([k, v]) => ({ label: v, value: k })).sort((a, b) => a.label.localeCompare(b.label))
                                                 ]}
                                             ></n-select>
                                             <n-virtual-list
