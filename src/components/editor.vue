@@ -186,7 +186,7 @@
                             </template>
                             <n-flex vertical>
                                 <n-button
-                                    v-for="e in ['blank', 'freedom', 'level', 'master', 'rating', 'power-bronze', 'power-silver', 'power-gold', 'power-freedom']"
+                                    v-for="e in ['blank', 'freedom', 'level', 'master', 'rating', 'power-bronze', 'power-silver', 'power-gold', 'power-platinum']"
                                     @click="config.perks.push(e)"
                                     ghost
                                     :color="perkColor[e].borderColor"
@@ -301,7 +301,7 @@ const perkColor = {
     'power-bronze': { borderColor: '#b17f5a', color: '#ffe6ca' },
     'power-silver': { borderColor: '#90a6f7', color: '#e3eeff' },
     'power-gold': { borderColor: '#f5b302', color: '#ffe9a9' },
-    'power-freedom': { borderColor: '#f492f8', color: '#ffdfff' },
+    'power-platinum': { borderColor: '#f492f8', color: '#ffdfff' },
 };
 const defaultPerksByTypes: Record<string, DXPASSPerk[]> = {
     bronze: ['power-bronze'],
