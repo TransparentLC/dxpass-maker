@@ -326,10 +326,15 @@ const setBackground = (file: File) => {
     config.backgroundRegion = undefined;
 };
 
+const configCharaRandom = Math.random();
+
 const config = reactive({
     type: 'freedom' as DXPASSType,
     charaRegion: undefined as ([number, number, number, number] | undefined),
-    background: new URL('../assets/UI_CardBase_0000006_550001.webp', import.meta.url).href,
+    background: (configCharaRandom < .2
+        ? new URL('../assets/希望の鍵-bg.avif', import.meta.url).href
+        : new URL('../assets/UI_CardBase_0000006_550001.avif', import.meta.url).href
+    ),
     backgroundRegion: undefined as ([number, number, number, number] | undefined),
     // (.25, 10000) (.5, 13000) (.8, 15000)
     rating: Math.round(16000 * Math.log(31 * Math.random() + 1) / Math.log(32)),
@@ -344,15 +349,19 @@ const config = reactive({
     playerNameZhFont: false,
     charaNameZhFont: false,
     formatOngekiCharaName: true,
-    ...(Math.random() > .5 ? {
-        chara: new URL('../assets/UI_CardChara_550105.webp', import.meta.url).href,
+    ...(configCharaRandom < .2 ? {
+        chara: new URL('../assets/希望の鍵-fg.avif', import.meta.url).href,
+        charaName: '希望の鍵',
+        version: '[maimaiDX]1.55-0291',
+    } : (configCharaRandom < .6 ? {
+        chara: new URL('../assets/UI_CardChara_550105.avif', import.meta.url).href,
         charaName: 'ソルト（ぷりずむぷらす）',
         version: '[maimaiDX]1.55-0282',
     } : {
-        chara: new URL('../assets/UI_CardChara_550106.webp', import.meta.url).href,
+        chara: new URL('../assets/UI_CardChara_550106.avif', import.meta.url).href,
         charaName: 'みるく（ぷりずむぷらす）',
         version: '[maimaiDX]1.55-0283',
-    }),
+    })),
 });
 config.perks.push(...defaultPerksByTypes[config.type]);
 
