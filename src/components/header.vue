@@ -40,7 +40,7 @@ const showDescription = () => dialog.create({
         <n-p>使用本工具可以快速生成 DXPASS 的卡片图片，你还可以自由对卡片上的内容进行 DIY，例如<n-text strong>将音击、甚至是其他游戏提取的、或是自己绘制的背景和角色立绘</n-text>添加到卡片上。生成的图片可以用于在线分享和自行制作实体周边（打印卡片、制作亚克力、PCB 和 NFC 卡说不定也可以？！）</n-p>
         <n-h3>设定项说明</n-h3>
         <n-p><n-text strong>背景和立绘：</n-text>建议使用 768x1052 或相同比例但更清晰的图片（DXPASS 实体卡片的大小是 63x88 mm 和 3mm 半径圆角），如果不需要白墨图/镭射层可以忽略立绘的设定。</n-p>
-        <n-p><n-text strong>反面图/白墨图：</n-text>可以用于制作亚克力挂件等，将没有立绘和其他元素覆盖的背景部分做成透明的。点击<n-a href={new URL('../assets/dxpass-border.png', import.meta.url).href} download>这里</n-a>可以下载刀线。</n-p>
+        <n-p><n-text strong>反面图/白墨图：</n-text>可以用于制作亚克力挂件等，将没有立绘和其他元素覆盖的背景部分做成透明的。</n-p>
         <n-image src={new URL('../assets/dxpass-acrylic.avif', import.meta.url).href} img-props={{ style: { maxWidth: '100%' } }}></n-image>
         <n-p><n-text tag="small" depth={3}>自制的亚克力材质的 DXPASS 效果图一例。</n-text></n-p>
         <n-p><n-text strong>镭射层：</n-text>DXPASS 实体卡片表面覆盖了有镭射效果的闪膜，此图的黑色部分即为覆盖了闪膜的位置。效果模拟图仅供参考，贴图是我自己搓的，已经尽力接近实体卡片的效果了……</n-p>

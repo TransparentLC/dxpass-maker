@@ -16,10 +16,16 @@
             <div ref="container-composite"></div>
         </n-tab-pane>
         <template #suffix>
-            <n-button type="primary" @click="save(canvas[tab])">
-                <template #icon><n-mdi :icon="mdiContentSave"></n-mdi></template>
-                保存图片
-            </n-button>
+            <n-flex vertical>
+                <n-button tag="a" :href="borderURL" download>
+                    <template #icon><n-mdi :icon="mdiCropFree"></n-mdi></template>
+                    下载刀线
+                </n-button>
+                <n-button type="primary" @click="save(canvas[tab])">
+                    <template #icon><n-mdi :icon="mdiContentSave"></n-mdi></template>
+                    保存图片
+                </n-button>
+            </n-flex>
         </template>
     </n-tabs>
     <n-image-preview
@@ -30,7 +36,7 @@
 
 <script setup lang="tsx">
 import { ref,onMounted, useTemplateRef } from 'vue';
-import { mdiContentSave } from '@mdi/js';
+import { mdiContentSave, mdiCropFree } from '@mdi/js';
 import NMdi from '../components/mdi.vue';
 import { canvas } from '../dxpass';
 
@@ -40,6 +46,8 @@ const containerBack = useTemplateRef('container-back');
 const containerMask = useTemplateRef('container-mask');
 const containerHolographic = useTemplateRef('container-holographic');
 const containerComposite = useTemplateRef('container-composite');
+
+const borderURL = new URL('../assets/dxpass-border.png', import.meta.url).href;
 
 onMounted(() => {
     containerFront.value!.prepend(canvas.front);
