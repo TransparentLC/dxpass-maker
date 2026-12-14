@@ -6,7 +6,7 @@ import qrcodeSegments from 'qrcode/lib/core/segments';
 import spritesheetUntyped from './assets/sprite.json';
 
 type DXPASSType = 'bronze' | 'silver' | 'gold' | 'freedom';
-type DXPASSPerk = 'blank' | 'freedom' | 'level' | 'master' | 'rating' | 'power-bronze' | 'power-silver' | 'power-gold' | 'power-freedom';
+type DXPASSPerk = 'blank' | 'freedom' | 'level' | 'master' | 'rating' | 'power-bronze' | 'power-silver' | 'power-gold' | 'power-platinum';
 
 const spritesheet = spritesheetUntyped as Record<keyof typeof spritesheetUntyped, [number, number, number, number]>;
 
