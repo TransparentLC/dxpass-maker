@@ -62,7 +62,7 @@ const backURL = new URL('../assets/UI_CMU_GachaScene_100000.png', import.meta.ur
 const renderDropdownLinks = (option: DropdownOption) => <n-button
     tag="a"
     href={option.key}
-    download
+    download={(option.key as string).split('/').pop()}
     ghost
     color="transparent"
     style="color:unset"
