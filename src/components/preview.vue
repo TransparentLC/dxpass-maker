@@ -17,10 +17,19 @@
         </n-tab-pane>
         <template #suffix>
             <n-flex vertical>
-                <n-button tag="a" :href="borderURL" download>
-                    <template #icon><n-mdi :icon="mdiCropFree"></n-mdi></template>
-                    下载刀线
-                </n-button>
+                <n-dropdown
+                    :options="[
+                        { label: '刀线图', key: borderURL },
+                        { label: '牌背图', key: backURL },
+                    ]"
+                    placement="top"
+                    :render-label="renderDropdownLinks"
+                >
+                    <n-button>
+                        <template #icon><n-mdi :icon="mdiPencilRuler"></n-mdi></template>
+                        设计资源
+                    </n-button>
+                </n-dropdown>
                 <n-button type="primary" @click="save(canvas[tab])">
                     <template #icon><n-mdi :icon="mdiContentSave"></n-mdi></template>
                     保存图片
@@ -36,9 +45,10 @@
 
 <script setup lang="tsx">
 import { ref,onMounted, useTemplateRef } from 'vue';
-import { mdiContentSave, mdiCropFree } from '@mdi/js';
+import { mdiContentSave, mdiPencilRuler } from '@mdi/js';
 import NMdi from '../components/mdi.vue';
 import { canvas } from '../dxpass';
+import type { DropdownOption } from 'naive-ui';
 
 const tab = ref<keyof typeof canvas>('front');
 const containerFront = useTemplateRef('container-front');
@@ -48,6 +58,16 @@ const containerHolographic = useTemplateRef('container-holographic');
 const containerComposite = useTemplateRef('container-composite');
 
 const borderURL = new URL('../assets/dxpass-border.png', import.meta.url).href;
+const backURL = new URL('../assets/UI_CMU_GachaScene_100000.png', import.meta.url).href;
+const renderDropdownLinks = (option: DropdownOption) => <n-button
+    tag="a"
+    href={option.key}
+    download
+    ghost
+    color="transparent"
+    style="color:unset"
+    size="small"
+>{ option.label }</n-button>;
 
 onMounted(() => {
     containerFront.value!.prepend(canvas.front);
