@@ -19,8 +19,8 @@
             <n-flex vertical>
                 <n-dropdown
                     :options="[
-                        { label: '刀线图', key: borderURL },
-                        { label: '牌背图', key: backURL },
+                        { label: '刀线图', key: borderURL, extra: 'dxpass-border.png' },
+                        { label: '牌背图', key: backURL, extra: 'UI_CMU_GachaScene_100000.png' },
                     ]"
                     placement="top"
                     :render-label="renderDropdownLinks"
@@ -62,7 +62,7 @@ const backURL = new URL('../assets/UI_CMU_GachaScene_100000.png', import.meta.ur
 const renderDropdownLinks = (option: DropdownOption) => <n-button
     tag="a"
     href={option.key}
-    download={(option.key as string).split('/').pop()}
+    download={option.extra as string}
     ghost
     color="transparent"
     style="color:unset"
