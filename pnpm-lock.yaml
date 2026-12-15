@@ -38,10 +38,10 @@ importers:
         version: 1.5.6
       '@vitejs/plugin-vue':
         specifier: ^6.1.1
-        version: 6.1.1(vite@8.4.2(@types/node@26.6.12)(terser@5.51.4))(vue@3.5.47(typescript@7.0.2))
+        version: 6.1.1(vite@8.4.3(@types/node@26.6.12)(terser@5.51.4))(vue@3.5.47(typescript@7.0.2))
       '@vitejs/plugin-vue-jsx':
         specifier: ^5.1.7
-        version: 5.1.7(vite@8.4.2(@types/node@26.6.12)(terser@5.51.4))(vue@3.5.47(typescript@7.0.2))
+        version: 5.1.7(vite@8.4.3(@types/node@26.6.12)(terser@5.51.4))(vue@3.5.47(typescript@7.0.2))
       '@vue/tsconfig':
         specifier: ^0.9.1
         version: 0.9.1(typescript@7.0.2)(vue@3.5.47(typescript@7.0.2))
@@ -56,16 +56,16 @@ importers:
         version: 7.0.2
       unplugin-auto-import:
         specifier: ^21.1.0
-        version: 21.1.0(rolldown@1.4.0)(vite@8.4.2(@types/node@26.6.12)(terser@5.51.4))
+        version: 21.1.0(rolldown@1.4.0)(vite@8.4.3(@types/node@26.6.12)(terser@5.51.4))
       unplugin-vue-components:
         specifier: ^32.1.0
-        version: 32.1.0(rolldown@1.4.0)(vite@8.4.2(@types/node@26.6.12)(terser@5.51.4))(vue@3.5.47(typescript@7.0.2))
+        version: 32.1.0(rolldown@1.4.0)(vite@8.4.3(@types/node@26.6.12)(terser@5.51.4))(vue@3.5.47(typescript@7.0.2))
       vite:
-        specifier: ^8.4.2
-        version: 8.4.2(@types/node@26.6.12)(terser@5.51.4)
+        specifier: ^8.4.3
+        version: 8.4.3(@types/node@26.6.12)(terser@5.51.4)
       vite-plugin-html:
         specifier: ^3.2.2
-        version: 3.2.2(vite@8.4.2(@types/node@26.6.12)(terser@5.51.4))
+        version: 3.2.2(vite@8.4.3(@types/node@26.6.12)(terser@5.51.4))
 
 packages:
 
@@ -1202,6 +1202,10 @@ packages:
     resolution: {integrity: sha512-P1Qzj0XXZjMda74C7qiVnBG90UKNbyNUAOeQRBW8X63RsIMV57gevRqjnkELdwtZ/S2/uQFksJhmwuN8xShLPw==}
     engines: {node: ^10 || ^12 || >=14}
 
+  postcss@8.5.35:
+    resolution: {integrity: sha512-BcO2AITrmcLMT9E6ePMePF2b8zIO3bDQrwcojnCZFncJ0V5cdITS09TOST7mj1wm/lCCMPmwkYUX3kY5zdLifA==}
+    engines: {node: ^10 || ^12 || >=14}
+
   powershell-utils@0.2.1:
     resolution: {integrity: sha512-C+y9x90UElAddDZmV4qOx9W53B61PO7cIqWz2dQsWlwswuq4mr8NEwytdGKboYbQlGZ3awrkTeNvcZiZNHnQ8A==}
     engines: {node: '>=20'}
@@ -1432,8 +1436,8 @@ packages:
     peerDependencies:
       vite: '>=2.0.0'
 
-  vite@8.4.2:
-    resolution: {integrity: sha512-d4dCHvfwICKgIMhjM/z7jeDck0b8i/Wx+gXXKNPeJ/kWiwssd8b0euHVSV1AXPJfnT/WcTIaxsueWBemexUpzw==}
+  vite@8.4.3:
+    resolution: {integrity: sha512-mnTcDbQ162pSk9n/6RODI/jK0pz5CbqL23sIqwq6QUB3yseRLQZQX0lzrKP73vccwiE0aKCcI/WDQVX2dlp2Yg==}
     engines: {node: ^20.19.0 || >=22.12.0}
     hasBin: true
     peerDependencies:
@@ -1918,22 +1922,22 @@ snapshots:
   '@typescript/typescript-win32-x64@7.0.2':
     optional: true
 
-  '@vitejs/plugin-vue-jsx@5.1.7(vite@8.4.2(@types/node@26.6.12)(terser@5.51.4))(vue@3.5.47(typescript@7.0.2))':
+  '@vitejs/plugin-vue-jsx@5.1.7(vite@8.4.3(@types/node@26.6.12)(terser@5.51.4))(vue@3.5.47(typescript@7.0.2))':
     dependencies:
       '@babel/core': 7.29.17
       '@babel/plugin-syntax-typescript': 7.29.17(@babel/core@7.29.17)
       '@babel/plugin-transform-typescript': 7.29.17(@babel/core@7.29.17)
       '@rolldown/pluginutils': 1.1.1
       '@vue/babel-plugin-jsx': 2.0.1(@babel/core@7.29.17)
-      vite: 8.4.2(@types/node@26.6.12)(terser@5.51.4)
+      vite: 8.4.3(@types/node@26.6.12)(terser@5.51.4)
       vue: 3.5.47(typescript@7.0.2)
     transitivePeerDependencies:
       - supports-color
 
-  '@vitejs/plugin-vue@6.1.1(vite@8.4.2(@types/node@26.6.12)(terser@5.51.4))(vue@3.5.47(typescript@7.0.2))':
+  '@vitejs/plugin-vue@6.1.1(vite@8.4.3(@types/node@26.6.12)(terser@5.51.4))(vue@3.5.47(typescript@7.0.2))':
     dependencies:
       '@rolldown/pluginutils': 1.1.1
-      vite: 8.4.2(@types/node@26.6.12)(terser@5.51.4)
+      vite: 8.4.3(@types/node@26.6.12)(terser@5.51.4)
       vue: 3.5.47(typescript@7.0.2)
 
   '@vue/babel-helper-vue-transform-on@2.0.1': {}
@@ -2599,6 +2603,12 @@ snapshots:
       picocolors: 1.1.1
       source-map-js: 1.3.0
 
+  postcss@8.5.35:
+    dependencies:
+      nanoid: 3.3.20
+      picocolors: 1.1.1
+      source-map-js: 1.3.0
+
   powershell-utils@0.2.1: {}
 
   qrcode@1.5.4:
@@ -2751,7 +2761,7 @@ snapshots:
 
   undici-types@8.9.0: {}
 
-  unimport@6.5.0(rolldown@1.4.0)(vite@8.4.2(@types/node@26.6.12)(terser@5.51.4)):
+  unimport@6.5.0(rolldown@1.4.0)(vite@8.4.3(@types/node@26.6.12)(terser@5.51.4)):
     dependencies:
       acorn: 8.19.0
       escape-string-regexp: 5.0.0
@@ -2765,7 +2775,7 @@ snapshots:
       scule: 1.3.0
       strip-literal: 4.0.0
       tinyglobby: 0.2.17
-      unplugin: 3.7.0(rolldown@1.4.0)(vite@8.4.2(@types/node@26.6.12)(terser@5.51.4))
+      unplugin: 3.7.0(rolldown@1.4.0)(vite@8.4.3(@types/node@26.6.12)(terser@5.51.4))
       unplugin-utils: 0.3.2
     optionalDependencies:
       rolldown: 1.4.0
@@ -2782,13 +2792,13 @@ snapshots:
 
   universalify@2.0.1: {}
 
-  unplugin-auto-import@21.1.0(rolldown@1.4.0)(vite@8.4.2(@types/node@26.6.12)(terser@5.51.4)):
+  unplugin-auto-import@21.1.0(rolldown@1.4.0)(vite@8.4.3(@types/node@26.6.12)(terser@5.51.4)):
     dependencies:
       local-pkg: 1.2.1
       magic-string: 1.4.5
       picomatch: 4.0.7
-      unimport: 6.5.0(rolldown@1.4.0)(vite@8.4.2(@types/node@26.6.12)(terser@5.51.4))
-      unplugin: 3.7.0(rolldown@1.4.0)(vite@8.4.2(@types/node@26.6.12)(terser@5.51.4))
+      unimport: 6.5.0(rolldown@1.4.0)(vite@8.4.3(@types/node@26.6.12)(terser@5.51.4))
+      unplugin: 3.7.0(rolldown@1.4.0)(vite@8.4.3(@types/node@26.6.12)(terser@5.51.4))
       unplugin-utils: 0.3.2
     transitivePeerDependencies:
       - '@farmfe/core'
@@ -2808,7 +2818,7 @@ snapshots:
       pathe: 2.0.3
       picomatch: 4.0.7
 
-  unplugin-vue-components@32.1.0(rolldown@1.4.0)(vite@8.4.2(@types/node@26.6.12)(terser@5.51.4))(vue@3.5.47(typescript@7.0.2)):
+  unplugin-vue-components@32.1.0(rolldown@1.4.0)(vite@8.4.3(@types/node@26.6.12)(terser@5.51.4))(vue@3.5.47(typescript@7.0.2)):
     dependencies:
       chokidar: 5.0.0
       local-pkg: 1.2.1
@@ -2817,7 +2827,7 @@ snapshots:
       obug: 2.2.1
       picomatch: 4.0.7
       tinyglobby: 0.2.17
-      unplugin: 3.7.0(rolldown@1.4.0)(vite@8.4.2(@types/node@26.6.12)(terser@5.51.4))
+      unplugin: 3.7.0(rolldown@1.4.0)(vite@8.4.3(@types/node@26.6.12)(terser@5.51.4))
       unplugin-utils: 0.3.2
       vue: 3.5.47(typescript@7.0.2)
     transitivePeerDependencies:
@@ -2832,7 +2842,7 @@ snapshots:
       - vite
       - webpack
 
-  unplugin@3.7.0(rolldown@1.4.0)(vite@8.4.2(@types/node@26.6.12)(terser@5.51.4)):
+  unplugin@3.7.0(rolldown@1.4.0)(vite@8.4.3(@types/node@26.6.12)(terser@5.51.4)):
     dependencies:
       '@jridgewell/remapping': 2.3.5
       '@rolldown/pluginutils': 1.1.1
@@ -2840,7 +2850,7 @@ snapshots:
       webpack-virtual-modules: 0.6.2
     optionalDependencies:
       rolldown: 1.4.0
-      vite: 8.4.2(@types/node@26.6.12)(terser@5.51.4)
+      vite: 8.4.3(@types/node@26.6.12)(terser@5.51.4)
 
   update-browserslist-db@1.4.0(browserslist@4.29.6):
     dependencies:
@@ -2853,7 +2863,7 @@ snapshots:
       evtd: 0.2.4
       vue: 3.5.47(typescript@7.0.2)
 
-  vite-plugin-html@3.2.2(vite@8.4.2(@types/node@26.6.12)(terser@5.51.4)):
+  vite-plugin-html@3.2.2(vite@8.4.3(@types/node@26.6.12)(terser@5.51.4)):
     dependencies:
       '@rollup/pluginutils': 4.2.1
       colorette: 2.0.20
@@ -2867,13 +2877,13 @@ snapshots:
       html-minifier-terser: 6.1.0
       node-html-parser: 5.4.2
       pathe: 0.2.0
-      vite: 8.4.2(@types/node@26.6.12)(terser@5.51.4)
+      vite: 8.4.3(@types/node@26.6.12)(terser@5.51.4)
 
-  vite@8.4.2(@types/node@26.6.12)(terser@5.51.4):
+  vite@8.4.3(@types/node@26.6.12)(terser@5.51.4):
     dependencies:
       lightningcss: 1.33.0
       picomatch: 4.0.7
-      postcss: 8.5.34
+      postcss: 8.5.35
       rolldown: 1.4.0
       tinyglobby: 0.2.17
     optionalDependencies:
