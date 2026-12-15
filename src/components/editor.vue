@@ -123,11 +123,27 @@
                         return true;
                     },
                 }">
-                    <n-input
-                        v-model:value="config.playerName"
-                        type="text"
-                        clearable
-                    ></n-input>
+                    <n-input-group>
+                        <n-input
+                            v-model:value="config.playerName"
+                            type="text"
+                            clearable
+                        ></n-input>
+                        <n-popover trigger="click">
+                            <template #trigger>
+                                <n-button>
+                                    <template #icon><n-mdi :icon="mdiSymbol"></n-mdi></template>
+                                </n-button>
+                            </template>
+                            <n-flex vertical>
+                                <n-grid x-gap="8" y-gap="8" cols="5">
+                                    <n-gi v-for="e in '・：；？！～／＋－×÷＝♂♀∀＃＆＊＠☆○◎◇□△▽♪†‡∑αβγθφψωДë＄（）．＿'.split('')">
+                                        <n-button @click="config.playerName += e" circle>{{ e }}</n-button>
+                                    </n-gi>
+                                </n-grid>
+                            </n-flex>
+                        </n-popover>
+                    </n-input-group>
                 </n-form-item>
             </n-gi>
             <n-gi>
@@ -282,7 +298,7 @@
 
 <script setup lang="tsx">
 import { nextTick, onMounted, reactive, ref, watch, type Ref } from 'vue';
-import { mdiCardsOutline, mdiCrop, mdiDiceMultipleOutline, mdiImageOutline, mdiPlus, mdiMagnify } from '@mdi/js';
+import { mdiCardsOutline, mdiCrop, mdiDiceMultipleOutline, mdiImageOutline, mdiPlus, mdiSymbol, mdiMagnify } from '@mdi/js';
 import NMdi from './mdi.vue';
 import { renderDXPass, loadImage, type DXPASSPerk, type DXPASSType, ensureJXLSupport } from '../dxpass';
 import selectFiles from '../select-files';
