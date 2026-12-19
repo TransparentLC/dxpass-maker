@@ -325,20 +325,26 @@ const renderDXPass = async (config: {
             ctx.drawImage(horoFrameLower, 0, 987);
 
             ctx.globalCompositeOperation = 'destination-out';
-            drawSprite(ctx, `${config.type}-icon`, ...({
-                bronze: [60, 27],
-                silver: [55, 24],
-                gold: [47, 24],
-                freedom: [45, 21],
-            } as Record<string, [number, number]>)[config.type]);
-            drawSprite(ctx, `rating-${ratingLevel}` as keyof typeof spritesheet, 461, 32);
-            drawSprite(ctx, 'player-name', 457, 107);
-            drawSprite(ctx, 'friend-code', 457, 148);
-            drawSprite(ctx, 'chara-name', 0, 790);
-            config.perks.slice(0, 3).forEach((e, i) => {
-                drawSprite(ctx, `perk-${e}` as keyof typeof spritesheet, 28 + i * 107, 870);
-            });
-            drawSprite(ctx, 'qrcode-base', 556, 841);
+            for (let i = 0; i < 12; i++) {
+                const rad = i / 12 * Math.PI * 2;
+                const dx = Math.cos(rad) * 10;
+                const dy = Math.sin(rad) * 10;
+                drawSprite(ctx, `${config.type}-icon`, ...({
+                    bronze: [60 + dx, 27 + dy],
+                    silver: [55 + dx, 24 + dy],
+                    gold: [47 + dx, 24 + dy],
+                    freedom: [45 + dx, 21 + dy],
+                } as Record<string, [number, number]>)[config.type]);
+                drawSprite(ctx, `rating-${ratingLevel}` as keyof typeof spritesheet, 461 + dx, 32 + dy);
+                drawSprite(ctx, 'player-name', 457 + dx, 107 + dy);
+                drawSprite(ctx, 'friend-code', 457 + dx, 148 + dy);
+                drawSprite(ctx, 'chara-name', 0 + dx, 790 + dy);
+                config.perks.slice(0, 3).forEach((e, i) => {
+                    drawSprite(ctx, `perk-${e}` as keyof typeof spritesheet, 28 + i * 107 + dx, 870 + dy);
+                });
+                drawSprite(ctx, 'qrcode-base', 556 + dx, 841 + dy);
+            }
+
             ctx.globalCompositeOperation = 'destination-over';
             ctx.fillRect(0, 0, canvas.holographic.width, canvas.holographic.height);
 
